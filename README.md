@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi 👋 I'm Kotha Anusha
 
-<!--
-**kothaanusha39-hub/kothaanusha39-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
+- 💻 Passionate about Software Development
+- 📊 Interested in Data Analytics
+- ☁️ Learning Cloud Computing
+- 🌱 Currently learning Java, Python, C and GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- Java
+- Python
+- C
+- Git & GitHub
+- Networking Fundamentals
+
+## 🎯 Career Goal
+To become a skilled Data Analyst and build innovative software solutions.
+
+## 📫 Connect with Me
+- GitHub: https://github.com/kothaanusha39-hub
+
+⭐ Thanks for visiting my profile!
