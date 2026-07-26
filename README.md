@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Kotha Anusha
 
-### 💻 Aspiring Software Engineer | Python Developer | Data Analytics Enthusiast
+### 💻 Aspiring Software Engineer | Data Analytics Enthusiast
 
 🎓 **B.Tech Computer Science & Engineering**  
 🏫 Vikas College of Engineering & Technology (2023–2027)
@@ -9,7 +9,7 @@
 
 ## 👩‍💻 About Me
 
-I am a passionate Computer Science student with a strong interest in **Software Development, Python, Data Analytics, and Cloud Computing**. I enjoy learning new technologies, solving real-world problems, and building practical projects that improve my programming skills.
+I am a passionate Computer Science student with a strong interest in **Software Development, Data Analytics, and Cloud Computing**. I enjoy learning new technologies, solving real-world problems, and building practical projects that improve my programming skills.
 
 ---
 
